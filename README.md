@@ -1,16 +1,13 @@
-## Hi there 👋
-
-<!--
-**jonessmnc-max/jonessmnc-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Jones Silva
+## Estudadante de Ciência de Dados na Escola do Futuro de Goias
+#### 🛠️toolbox Técnico 
+- **Dados:** Python (Pandas, Seaborn), SQL (MySQL), NoSQL(ElasticSearch)
+- **Visualização:** Matplotlib, Kibana, Power BI, Excel
+- **Ferramentas:** Git, Githun, VS Code
+- **Machine Learning:** scikit-learn
+#### 🟨 Projetos em Destaque 
+- [TechStore Analysis](jonessmnc-max/techstore): Consultoria para empresa TechStore
+### 🎓conhecimento futurs 
+- **Visualização de dados:** Looker, tableau
+- **Cloud:** AWS
+- **LIguagens:** R
